@@ -102,8 +102,7 @@ Responsável exclusivamente pela construção visual da aplicação:
 ## Como Executar o Projeto
 
 ### Clone o repositório
-git clone https://github.com/seu-usuario/conversor-moedas-python.git
-
+git clone https://github.com/ViniciusMarinho007/conversor-moedas-python/tree/main
 ### Entre na pasta do projeto
 cd conversor-moedas-python
 
